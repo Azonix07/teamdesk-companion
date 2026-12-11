@@ -2,11 +2,11 @@
 
 Installers for TeamDesk Companion, the desktop app that tells your company's TeamDesk hub which files you are changing in one Git repository folder, so you and a teammate are both alerted before you change the same file.
 
-You normally don't need this page: open your TeamDesk invite and use **Download companion** there.
+You normally don't need this page: download the app from your TeamDesk invite or the **Download** page on the TeamDesk website.
 
 ## Install
 
-- **macOS, Apple silicon (M1 or later):** `TeamDesk.Companion-0.2.4-arm64.dmg`. The app is not yet notarised by Apple, so the first time, right-click the app and choose **Open**, or go to System Settings → Privacy & Security → **Open Anyway**. Intel Macs are not supported by this release.
+- **macOS, Apple silicon (M1 or later):** `TeamDesk.Companion-0.2.4-arm64.dmg`. The app is not yet notarised by Apple, so macOS blocks the first launch: click **Done**, then open System Settings → Privacy & Security, scroll to **Security** and click **Open Anyway** next to TeamDesk Companion. (Right-click → Open no longer bypasses this on current macOS.) Intel Macs are not supported by this release.
 - **Windows 10 and 11:** `TeamDesk.Companion.Setup.0.2.4.exe`. The installer is not yet code-signed; if SmartScreen warns, choose **More info → Run anyway**.
 
 ## Connect
